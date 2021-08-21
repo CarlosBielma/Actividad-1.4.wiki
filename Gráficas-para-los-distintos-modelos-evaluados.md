@@ -20,3 +20,4 @@ CPU cores: 4
 Threads/core: 8
 Threads óptimos: 150 (0.209seg)
 ```
+![grafica procesamiento](https://user-images.githubusercontent.com/38736789/130334430-7aae5935-32c3-474a-a9da-95d849b4091f.PNG)
