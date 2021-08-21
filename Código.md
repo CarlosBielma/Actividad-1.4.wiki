@@ -1,5 +1,8 @@
+```
 #include <stdio.h>
 #include "omp.h"
+````
+
 static long num_pasos=100000000; //en esta variable se definen los 1x10^8 puntos
 double paso;
 #define NUM_THREADS 160 //Aquí es donde definimos los hilos a usar
