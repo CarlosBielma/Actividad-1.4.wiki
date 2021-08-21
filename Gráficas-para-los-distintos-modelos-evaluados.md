@@ -1,3 +1,4 @@
+![alien](https://user-images.githubusercontent.com/48254222/130333961-70fb4c2f-9dec-40ac-8bdb-ecb817e95977.jpg)
 
 Características de Alienware 15 R3:
 ```
