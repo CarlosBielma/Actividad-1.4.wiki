@@ -40,7 +40,7 @@ for(i=0, pi=0.0; i<nthreads;i++){
     pi+=sum[i]*paso;
 }
 ````
-Finalmente se detiene el reloj de ejecución se hace la diferencia para tener el tiempo total de ejecución y se imprimen tanto este como el resultado de la integral definida
+Finalmente se detiene el reloj de ejecución se hace la diferencia para obtener el tiempo total de ejecución, y se imprimen tanto este, como el resultado de la integral definida
 ```
     const double endTime = omp_get_wtime();
     tiempo=t2-t1;
