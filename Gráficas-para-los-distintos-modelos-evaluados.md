@@ -21,3 +21,14 @@ Threads/core: 8
 Threads óptimos: 150 (0.209seg)
 ```
 ![grafica procesamiento](https://user-images.githubusercontent.com/38736789/130334430-7aae5935-32c3-474a-a9da-95d849b4091f.PNG)
+
+![vivoBookX512DA](https://www.asus.com/media/global/gallery/tnffstbnfsl6xpnd_setting_xxx_0_90_end_2000.png)
+
+Características de la laptop ASUS VivoBook 512DA:
+```
+Procesador: AMD Ryzen 5 3500U with Radeon Vega Mobile Gfx     2.10 GHz
+Ram: 8.00 GB (5.95 usable)
+CPU cores: 4
+Threads/core: 8
+Threads óptimos: 620 (0.360 seg)
+```
