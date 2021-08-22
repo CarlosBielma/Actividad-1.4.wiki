@@ -32,3 +32,4 @@ CPU cores: 4
 Threads/core: 8
 Threads óptimos: 620 (0.360 seg)
 ```
+
