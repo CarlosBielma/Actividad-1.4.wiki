@@ -32,3 +32,4 @@ CPU cores: 4
 Threads/core: 8
 Threads óptimos: 620 (0.360 seg)
 ```
+![Hilos_Act4](https://user-images.githubusercontent.com/78612711/130340373-9332a05c-8af9-4321-944f-bf1a549aad78.JPG)
